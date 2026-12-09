@@ -17,8 +17,6 @@ int main(){
     printf("%c\n", c);
 
     
-
-    
     int width = 52;
     int height = 14;
 
