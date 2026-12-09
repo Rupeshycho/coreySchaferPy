@@ -27,6 +27,8 @@ print(soup.title.text)
 
 
 
+
+#First Scrapping a demo bookks.toscrape.com
 import requests
 from bs4 import BeautifulSoup
 
@@ -44,6 +46,43 @@ soup = BeautifulSoup(response.text, "html.parser")
 
 # Extract website title
 print("Website Title:", soup.title.text.strip())
+
+
+
+
+#Extract book information from the books 
+
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://books.toscrape.com/"
+
+response = requests.get(url)
+soup = BeautifulSoup(response.text, "html.parser")
+
+# Find all book containers
+books = soup.find_all("article", class_="product_pod")
+
+print("Total books found:", len(books))
+
+# Extract information from each book
+for book in books:
+
+    # Extract title
+    title = book.h3.a["title"]
+
+    # Extract price
+    price = book.find("p", class_="price_color").text
+
+    # Extract rating
+    rating = book.find("p", class_="star-rating")["class"][1]
+
+    # Print information
+    print("-------------------------")
+    print("Title:", title)
+    print("Price:", price)
+    print("Rating:", rating)
+
 
 
 
