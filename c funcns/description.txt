@@ -1,0 +1,12 @@
+A functions is a block of code designed to perform a particular task. 
+Fro example, your program  can have functions. 
+like login(), draw(), convert(), calculate(). 
+
+The purpose of a function is to create it once and call it multiple times when needed to perform particular taks. 
+
+main(), printf() and scanf() are the functions. 
+
+NOTE: That the name of the function is followed by parentheses().
+The statements of the functions are inside curly braces{}
+
+
